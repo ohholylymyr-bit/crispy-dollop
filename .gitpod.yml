@@ -1,0 +1,9 @@
+image:
+  file: .gitpod.Dockerfile
+
+tasks:
+  - init: echo "Gitpod ready for Kaira!"
+    command: bash start-kaira.sh
+ports:
+  - port: 18332
+    onOpen: open-preview
